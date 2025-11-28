@@ -1,0 +1,2 @@
+# Driver-Drowsiness-Detection-Based-on-CNN-Architecture-Optimization-Using-Genetic-Algorithm
+This project presents a driver drowsiness detection system using a CNN optimized by a Genetic Algorithm. GA automatically selects the best CNN architecture for accurate classification of alert and drowsy states. The optimized model supports real-time monitoring and helps prevent accidents by providing early warnings.
